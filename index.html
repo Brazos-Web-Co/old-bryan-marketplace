@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Old Bryan Marketplace | Antiques &amp; Home Decor, Historic Downtown Bryan</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Old Bryan Marketplace, 202 South Bryan Avenue, Historic Downtown Bryan, Texas. A 22,000 square foot building, built in 1908, filled with treasures old and new.">
+<style>
+@font-face{font-family:"Playfair Display";src:url("fonts/PlayfairDisplay-VariableFont_wght.ttf") format("truetype");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("fonts/PlayfairDisplay-Italic-VariableFont_wght.ttf") format("truetype");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Lora";src:url("fonts/Lora-VariableFont_wght.ttf") format("truetype");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Lora";src:url("fonts/Lora-Italic-VariableFont_wght.ttf") format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
+
+:root{
+  --paper:#F1E7D6;
+  --paper-2:#E7D9C2;
+  --paper-hi:#F8F2E7;
+  --oxblood:#7A1520; /* closer to logo brick red */
+  --oxblood-deep:#5A1018;
+  --forest:#1F3A2E;
+  --forest-deep:#162A21;
+  --ink:#1B1714;
+  --ink-soft:#4A4038;
+  --rule:#CBB99C;
+  --rule-dark:rgba(241,231,214,.28);
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --body:"Lora",Georgia,"Times New Roman",serif;
+  --gutter:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(107,31,42,.035) 1px,transparent 1px),radial-gradient(rgba(31,58,46,.03) 1px,transparent 1px);
+  background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+img{max-width:100%;display:block}
+a{color:var(--oxblood)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--oxblood);outline-offset:3px}
+.dark a:focus-visible,.footer a:focus-visible,.bar a:focus-visible{outline-color:var(--paper)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:100}
+.skip:focus{left:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- masthead ---------- */
+.masthead{border-bottom:1px solid var(--ink)}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);
+  font-family:var(--body);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+.mast-top .r{display:none}
+.mast-main{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:14px 0 12px}
+.logo{display:inline-block}
+.logo img{width:214px;height:auto}
+.mast-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid var(--oxblood);color:var(--oxblood);text-decoration:none;
+  font-family:var(--body);font-weight:600;font-size:14px;letter-spacing:.04em;white-space:nowrap}
+.mast-call svg{width:16px;height:16px;flex:none}
+.mast-call .full{display:none}
+.nav{border-top:3px double var(--ink)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:4px}
+.nav a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 6px;text-decoration:none;color:var(--ink);
+  font-family:var(--body);font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.nav a:hover{color:var(--oxblood)}
+.desk-only{display:none}
+
+/* ---------- type ---------- */
+.kicker{font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--oxblood);margin:0 0 14px;display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:28px;height:1px;background:var(--oxblood);flex:none}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;color:var(--ink)}
+h1{font-size:46px;line-height:1.02;letter-spacing:-.01em}
+h1 em{font-style:italic;font-weight:500;color:var(--oxblood)}
+h2{font-size:34px;line-height:1.1}
+h2 em{font-style:italic;color:var(--oxblood)}
+.deck{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.45;color:var(--ink-soft);margin:18px 0 0}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;text-decoration:none;
+  font-family:var(--body);font-weight:600;font-size:15px;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid transparent;transition:background .15s,color .15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:var(--oxblood);color:var(--paper);border-color:var(--oxblood);box-shadow:3px 3px 0 var(--ink)}
+.btn-primary:hover{background:var(--oxblood-deep)}
+.btn-secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-secondary:hover{background:var(--ink);color:var(--paper)}
+.btn-paper{background:var(--paper);color:var(--oxblood);border-color:var(--paper)}
+.btn-ghost-paper{background:transparent;color:var(--paper);border-color:var(--paper)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.actions .btn{flex:1 1 150px}
+
+/* ---------- hero ---------- */
+.hero{padding:36px 0 44px}
+.hero-grid{display:grid;gap:34px}
+.hero-copy .meta{margin:22px 0 0;padding-top:14px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:6px 18px;
+  font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.hero-copy .meta b{font-weight:600;color:var(--ink)}
+
+.collage{position:relative;margin:6px 0 0}
+.collage figure{margin:0}
+.plate{background:var(--paper-hi);padding:8px 8px 0;border:1px solid var(--rule);box-shadow:0 10px 24px rgba(27,23,20,.16)}
+.plate img{width:100%;height:100%;object-fit:cover}
+.plate figcaption,.cap{font-family:var(--body);font-style:italic;font-size:12.5px;line-height:1.35;color:var(--ink-soft);padding:7px 2px 8px}
+.plate-a{width:78%;margin-left:auto!important;transform:rotate(1.2deg);margin-bottom:120px!important}
+.plate-a .ph{aspect-ratio:4/3}
+.plate-b{width:50%;margin-top:-22%!important;transform:rotate(-2.4deg);position:relative;z-index:2}
+.plate-b .ph{aspect-ratio:3/4}
+.plate-c{width:42%;position:absolute;right:2%;bottom:0;transform:rotate(2.6deg);z-index:3}
+.plate-c .ph{aspect-ratio:2/3}
+.stamp{position:absolute;left:54%;top:-14px;z-index:4;width:84px;height:84px;border-radius:50%;background:var(--forest);color:var(--paper);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);
+  border:1px solid var(--paper);box-shadow:0 0 0 4px var(--forest),0 0 0 5px rgba(241,231,214,.7);font-family:var(--body)}
+.stamp small{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase}
+.stamp b{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1}
+
+/* ---------- hours ribbon ---------- */
+.ribbon{background:var(--forest);color:var(--paper);border-top:4px double var(--paper);border-bottom:4px double var(--paper);outline:1px solid var(--forest)}
+.ribbon .wrap{display:grid;gap:14px;padding-top:22px;padding-bottom:22px}
+.ribbon .lbl{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--paper);opacity:.9;margin:0}
+.ribbon .hrs{font-family:var(--serif);font-size:24px;line-height:1.2;margin:2px 0 0}
+.ribbon .hrs span{font-style:italic;opacity:.92}
+.ribbon .links{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px}
+.ribbon a{color:var(--paper);text-underline-offset:3px}
+.ribbon .note{margin:0;font-size:13px;font-style:italic;opacity:.9}
+
+/* ---------- story ---------- */
+.story{padding:64px 0}
+.story-grid{display:grid;gap:36px}
+.story h2{margin-bottom:22px}
+.prose p{margin:0 0 18px}
+.dropcap::first-letter{font-family:var(--serif);font-weight:700;float:left;font-size:78px;line-height:.78;padding:8px 10px 0 0;color:var(--oxblood)}
+.pull{margin:30px 0;padding:22px 0;border-top:3px double var(--oxblood);border-bottom:3px double var(--oxblood);text-align:center}
+.pull q{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.2;color:var(--oxblood);quotes:"\201C" "\201D"}
+.pull cite{display:block;margin-top:10px;font-style:normal;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
+.timeline{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid var(--ink)}
+.timeline li{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.timeline .yr{font-family:var(--serif);font-weight:600;font-size:22px;color:var(--forest);line-height:1.2}
+.timeline p{margin:0;font-size:15.5px;line-height:1.5}
+.story-side figure{margin:0}
+.story-side .plate{transform:rotate(-1.4deg)}
+.story-side .ph{aspect-ratio:4/3}
+.story-side .plate + .plate{margin-top:26px;transform:rotate(1.6deg);width:86%;margin-left:auto}
+.story-side .plate + .plate .ph{aspect-ratio:4/3}
+.side-note{margin-top:26px;padding:18px 20px;background:var(--paper-2);border-left:3px solid var(--forest)}
+.side-note p{margin:0;font-size:15.5px}
+.side-note b{font-family:var(--serif);font-weight:600;display:block;font-size:19px;margin-bottom:4px}
+
+/* ---------- carry (index) ---------- */
+.carry{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:64px 0}
+.carry-head{display:grid;gap:14px;margin-bottom:30px}
+.carry-head p{margin:0;max-width:560px;color:var(--ink-soft)}
+.index{border-top:3px double var(--ink)}
+.dept{border-bottom:1px solid var(--rule);padding:20px 0}
+.dept-row{display:grid;grid-template-columns:44px 1fr;gap:6px 10px;align-items:baseline}
+.dept .no{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--oxblood)}
+.dept h3{font-size:26px;line-height:1.15;font-weight:500}
+.dept p{grid-column:2;margin:6px 0 0;font-size:15.5px;line-height:1.55;color:var(--ink-soft)}
+.dept .thumb{display:none}
+.carry-foot{margin-top:28px;display:grid;gap:18px}
+.carry-foot .plates{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.carry-foot figure{margin:0}
+.carry-foot .plate:first-child{transform:rotate(-1.5deg)}
+.carry-foot .plates .plate:last-child{transform:rotate(1.5deg);margin-top:18px}
+.carry-foot .ph{aspect-ratio:2/3}
+.fineprint{font-size:13.5px;font-style:italic;color:var(--ink-soft);margin:0}
+
+/* ---------- design ---------- */
+.design{padding:64px 0}
+.design-grid{display:grid;gap:30px}
+.design-panel{background:var(--forest);color:var(--paper);padding:34px 24px;position:relative}
+.design-panel::before{content:"";position:absolute;inset:8px;border:1px solid var(--rule-dark);pointer-events:none}
+.design-panel .kicker{color:var(--paper)}
+.design-panel .kicker::before{background:var(--paper)}
+.design-panel h2{color:var(--paper)}
+.design-panel h2 em{color:var(--paper)}
+.design-panel p{margin:16px 0 0}
+.design-panel a{color:var(--paper)}
+.design-panel a.btn-paper{color:var(--oxblood)}
+.svc{list-style:none;margin:22px 0 0;padding:0;columns:1;border-top:1px solid var(--rule-dark)}
+.svc li{padding:9px 0;border-bottom:1px solid var(--rule-dark);font-size:16px;display:flex;gap:12px;align-items:baseline}
+.svc li::before{content:"";width:7px;height:7px;background:var(--paper);transform:rotate(45deg);flex:none;position:relative;top:-2px}
+.design-photo .plate{transform:rotate(1.8deg)}
+.design-photo .ph{aspect-ratio:3/4}
+.design-photo figure{margin:0;width:78%;margin-left:auto}
+
+/* ---------- visit ---------- */
+.visit{padding:64px 0 72px;border-top:1px solid var(--ink)}
+.visit-grid{display:grid;gap:34px}
+.visit h2{margin-bottom:8px}
+.addr{font-family:var(--serif);font-size:24px;line-height:1.3;margin:18px 0 4px}
+.addr-sub{margin:0 0 18px;color:var(--ink-soft)}
+.phone-big{display:inline-block;font-family:var(--serif);font-size:30px;color:var(--oxblood);text-decoration:none;border-bottom:2px solid var(--oxblood);line-height:1.2}
+.hours{width:100%;border-collapse:collapse;margin-top:26px;border-top:3px double var(--ink)}
+.hours caption{text-align:left;font-family:var(--body);font-weight:600;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--oxblood);padding:14px 0 8px}
+.hours th,.hours td{padding:10px 0;border-bottom:1px solid var(--rule);text-align:left;font-weight:400;font-size:16px}
+.hours td{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.closed th,.hours tr.closed td{color:var(--ink-soft);font-style:italic}
+.hours-note{font-size:13.5px;color:var(--ink-soft);margin:12px 0 0}
+.holiday{margin-top:18px;padding:12px 14px;border:1.5px dashed var(--oxblood);font-size:14.5px}
+.holiday b{color:var(--oxblood);letter-spacing:.12em;font-size:12px;text-transform:uppercase}
+.visit-links{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.visit-links a{font-size:15.5px}
+.map{margin:0}
+.map .frame{border:1px solid var(--ink);padding:8px;background:var(--paper-hi);box-shadow:6px 6px 0 var(--paper-2)}
+.map img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.mapframe{display:block;width:100%;height:280px;border:0;background:var(--paper-2);aspect-ratio:3/2}
+.map figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;font-size:14px;font-style:italic;color:var(--ink-soft)}
+.map figcaption a{font-style:normal;font-weight:600}
+
+/* ---------- footer ---------- */
+.footer{background:var(--ink);color:var(--paper);padding:48px 0 110px}
+.footer .wrap{display:grid;gap:26px}
+
+.footer-logo{display:inline-block;padding:10px 14px;background:var(--paper-hi);border-radius:4px;margin-bottom:10px}
+.footer-logo img{width:220px;height:auto;display:block}
+
+.footer .wordmark{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.1}
+.footer .wordmark span{font-style:normal;font-size:18px;letter-spacing:.08em}
+.footer p{margin:6px 0}
+.footer a{color:var(--paper)}
+.footer .cols{display:grid;gap:22px}
+.footer .lbl{font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 6px;opacity:.85}
+.footer .legal{border-top:1px solid rgba(241,231,214,.25);padding-top:18px;font-size:13px;opacity:.85}
+.footer .legal p{margin:4px 0}
+
+/* ---------- mobile action bar ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:var(--paper);border-top:3px double var(--ink)}
+.bar .btn{min-height:48px;padding:0 12px;font-size:14px}
+
+/* ---------- tablet ---------- */
+@media (min-width:700px){
+  .mast-top .r{display:inline}
+  .mast-call .full{display:inline}
+  .mast-call .short{display:none}
+  .logo img{width:280px}
+  h1{font-size:60px}
+  .collage{max-width:620px}
+  .design-photo figure{width:60%}
+}
+
+/* ---------- desktop ---------- */
+@media (min-width:1024px){
+  :root{--gutter:48px}
+  body{font-size:18px}
+  .mast-top{font-size:12.5px;padding:10px 0}
+  .mast-main{grid-template-columns:1fr auto 1fr;padding:22px 0 18px}
+  .mast-main .logo{grid-column:2;justify-self:center}
+  .logo img{width:380px}
+  .mast-main .mast-call{grid-column:3;justify-self:end}
+  .mast-side{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
+  .nav ul{justify-content:center;gap:56px}
+  .nav a{font-size:14px;min-height:50px}
+  .desk-only{display:flex}
+
+  h1{font-size:84px;line-height:.98}
+  h2{font-size:50px}
+  .deck{font-size:24px}
+  .kicker{font-size:13px}
+
+  .hero{padding:64px 0 84px}
+  .hero-grid{grid-template-columns:5fr 7fr;gap:56px;align-items:center}
+  .hero-copy{padding-right:10px}
+  .actions .btn{flex:0 0 auto}
+  .collage{margin:0;max-width:none;padding-bottom:20px}
+  .plate-a{width:74%}
+  .plate-b{width:44%;margin-top:-20%!important}
+  .plate-c{width:36%;right:0;bottom:-6px}
+  .stamp{width:112px;height:112px;left:50%;top:-26px}
+  .stamp b{font-size:32px}
+  .stamp small{font-size:11px}
+
+  .ribbon .wrap{grid-template-columns:auto minmax(220px,1fr) auto;align-items:center;gap:40px;padding-top:26px;padding-bottom:26px}
+  .ribbon .hrs{font-size:30px}
+  .ribbon .links{justify-content:flex-end}
+
+  .story{padding:112px 0}
+  .story-grid{grid-template-columns:7fr 5fr;gap:80px;align-items:start}
+  .story-side{position:sticky;top:32px;padding-top:40px}
+  .dropcap::first-letter{font-size:104px}
+  .pull q{font-size:42px}
+  .timeline li{grid-template-columns:96px 1fr}
+
+  .carry{padding:112px 0}
+  .carry-head{grid-template-columns:1fr 1fr;align-items:end;gap:40px;margin-bottom:44px}
+  .index{display:grid;grid-template-columns:1fr 1fr;column-gap:72px}
+  .dept{padding:24px 0}
+  .dept-row{grid-template-columns:52px 1fr 112px;gap:8px 14px}
+  .dept h3{font-size:30px}
+  .dept p{font-size:16px}
+  .dept .thumb{display:block;grid-column:3;grid-row:1 / span 2;width:112px;height:112px;object-fit:cover;border:1px solid var(--rule);padding:4px;background:var(--paper-hi);align-self:center}
+  .carry-foot{grid-template-columns:1fr 420px;gap:72px;align-items:center;margin-top:44px}
+  .carry-foot .plates{grid-template-columns:1fr 1fr}
+
+  .design{padding:112px 0}
+  .design-grid{grid-template-columns:8fr 4fr;gap:64px;align-items:center}
+  .design-panel{padding:64px 64px}
+  .svc{columns:2;column-gap:48px}
+  .svc li{break-inside:avoid}
+  .design-photo figure{width:100%}
+
+  .visit{padding:112px 0}
+  .visit-grid{grid-template-columns:5fr 7fr;gap:80px;align-items:start}
+  .addr{font-size:30px}
+  .phone-big{font-size:38px}
+
+  .footer{padding:72px 0 56px}
+  .footer .cols{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+  .bar{display:none}
+}
+@media (min-width:1024px){.hero .actions{flex-wrap:nowrap}.hero .actions .btn{white-space:nowrap}}
+@media (max-width:420px){.visit .actions .btn{white-space:nowrap;letter-spacing:.08em;padding:0 14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="mast-top">
+      <span>Historic Downtown Bryan, Texas</span>
+      <span class="r">Antiques &amp; Home Decor</span>
+      <span class="r">202 South Bryan Avenue</span>
+    </div>
+    <div class="mast-main">
+      <span class="mast-side desk-only">Building built 1908</span>
+      <a class="logo" href="#top" aria-label="Old Bryan Marketplace, home">
+        <img src="assets/logo-old-bryan-marketplace.png" width="341" height="47" alt="Old Bryan Marketplace">
+      </a>
+      <a class="mast-call" href="tel:+19797793245" aria-label="Call Old Bryan Marketplace at 979-779-3245">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span class="short">Call</span><span class="full">979&#8209;779&#8209;3245</span>
+      </a>
+    </div>
+  </div>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <ul>
+        <li><a href="#building">The Building</a></li>
+        <li><a href="#carry">What We Carry</a></li>
+        <li class="desk-only"><a href="#design">Design</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">Antiques &amp; home decor</p>
+      <h1 id="hero-title">Treasures <em>old</em> and&nbsp;new</h1>
+      <p class="deck">Leaded glass doors, pine floors, bricked archways and fireplaces are the beginning of Old Bryan Marketplace&rsquo;s charm.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=202+S+Bryan+Ave%2C+Bryan%2C+TX+77803" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          Get directions</a>
+        <a class="btn btn-secondary" href="tel:+19797793245">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call the store</a>
+      </div>
+      <p class="meta"><span><b>Mon&ndash;Sat</b> 10am&ndash;5pm</span><span><b>Sunday</b> Closed</span><span>22,000 sq ft</span></p>
+    </div>
+
+    <div class="collage" aria-label="Photos of Old Bryan Marketplace">
+      <figure class="plate plate-a">
+        <div class="ph"><img src="assets/facebook-storefront-doors.jpg" width="960" height="704" alt="The leaded glass double doors at 202, framed by brick, with hanging flower baskets and potted geraniums" fetchpriority="high"></div>
+        <figcaption>The leaded glass doors at 202 South Bryan Avenue</figcaption>
+      </figure>
+      <figure class="plate plate-b">
+        <div class="ph"><img src="assets/interior-farmhouse-table.jpg" width="600" height="800" alt="Inside the store: a weathered wood wall hung with ironstone platters above a farmhouse table set with lamps, tureens and a bowl of green apples"></div>
+        <figcaption>Ironstone, lamps and farmhouse finds</figcaption>
+      </figure>
+      <figure class="plate plate-c">
+        <div class="ph"><img src="assets/lighting-bottle-chandelier.jpg" width="275" height="413" alt="A chandelier made of green glass bottles hanging against a white brick wall"></div>
+        <figcaption>Lighting</figcaption>
+      </figure>
+      <div class="stamp" aria-hidden="true"><small>Built</small><b>1908</b><small>Bryan</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOURS RIBBON ================= -->
+<aside class="ribbon dark" aria-label="Store hours and contact">
+  <div class="wrap">
+    <div>
+      <p class="lbl">Store hours</p>
+      <p class="hrs">Monday&ndash;Saturday, 10am&ndash;5pm <span>&middot; Sunday closed</span></p>
+    </div>
+    <p class="note">Hours as listed on oldbryan.com. Please call ahead to confirm.</p>
+    <div class="links">
+      <a href="tel:+19797793245">979&#8209;779&#8209;3245</a>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=202+S+Bryan+Ave%2C+Bryan%2C+TX+77803" target="_blank" rel="noopener">202 S Bryan Ave, Bryan, TX 77803</a>
+    </div>
+  </div>
+</aside>
+
+<!-- ================= STORY ================= -->
+<section class="story" id="building" aria-labelledby="story-title">
+  <div class="wrap story-grid">
+    <div class="story-main">
+      <p class="kicker">The building &middot; a short history</p>
+      <h2 id="story-title">One of the most well known old buildings in <em>Historic Downtown Bryan</em></h2>
+      <div class="prose" style="margin-top:26px">
+        <p class="dropcap">Old Bryan Marketplace&rsquo;s home is one of the most well known old buildings in Historic Downtown Bryan. Built in 1908 and added on to five times, this rambling 22,000 square foot building received a labor of love makeover in 1996 when purchased by Kay Conlee. Leaded glass doors, pine floors, bricked archways and fireplaces are just a beginning of its charm. Filled to the brim with treasures, both old and new, there&rsquo;s a sense of discovery throughout.</p>
+        <p>The owner is fourth generation Bryan resident, Kay Conlee. While antiquing or &ldquo;Junking&rdquo; was simply a passionate pastime, Conlee never dreamed something she loved so much would become her business&hellip;her life!</p>
+        <p>Overstuffed furniture and warm lighting invite you to browse, sit or at least stay a while. The friendliness you&rsquo;ll find will make you feel like family!</p>
+      </div>
+
+      <blockquote class="pull">
+        <q>A Trip To Bountiful!</q>
+        <cite>In Kay&rsquo;s eyes, a trip to Old Bryan Marketplace and the Downtown Area</cite>
+      </blockquote>
+
+      <ol class="timeline" aria-label="Timeline from the store's history page">
+        <li><span class="yr">1908</span><p>The building is built, and later added on to five times.</p></li>
+        <li><span class="yr">1996</span><p>Purchased by Kay Conlee and given a labor of love makeover. Historic Preservation Award.</p></li>
+        <li><span class="yr">1998</span><p>Newman 10.</p></li>
+        <li><span class="yr">2000</span><p>First recipient of the Downtown Impact Award.</p></li>
+        <li><span class="yr">2003</span><p>In December, Grant comes home to add his full time energy and creativity to the store.</p></li>
+      </ol>
+    </div>
+
+    <div class="story-side">
+      <figure class="plate">
+        <div class="ph"><img src="assets/destination-bryan-exterior.jpg" width="1200" height="630" alt="The long red brick front of the Old Bryan Marketplace building with OLD BRYAN MARKETPLACE painted along the top"></div>
+        <figcaption>The brick front on South Bryan Avenue</figcaption>
+      </figure>
+      <figure class="plate">
+        <div class="ph"><img src="assets/contact-interior-cabinet.jpg" width="350" height="263" alt="Inside the store: a painted cabinet, a glass-front cupboard, lamps and framed art against a wall of reclaimed wood planks"></div>
+        <figcaption>Painted furniture and reclaimed wood inside</figcaption>
+      </figure>
+      <div class="side-note">
+        <b>A family store</b>
+        <p>Old Bryan Marketplace is a mother and son family owned and operated business. All three of Kay&rsquo;s children, Allison, Whitney and Grant, have at some point worked and added to the Marketplace.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHAT WE CARRY ================= -->
+<section class="carry" id="carry" aria-labelledby="carry-title">
+  <div class="wrap">
+    <div class="carry-head">
+      <div>
+        <p class="kicker">Inside the store</p>
+        <h2 id="carry-title">What we <em>carry</em></h2>
+      </div>
+      <p>Offerings abound&hellip; furniture, home accessories, gifts, florals, personalized invitations and stationery, collectibles, easy to wear womens clothing and a small comfy shoe collection.</p>
+    </div>
+
+    <div class="index">
+      <article class="dept"><div class="dept-row"><span class="no">01</span><h3>Furniture</h3>
+        <p>From vintage to contemporary. With a constant influx of merchandise, we&rsquo;re never the same place twice. Custom upholstery, including Norwalk Furniture, Lee Industries and Best Slipcover Company.</p>
+        <img class="thumb" src="assets/furniture-chest.jpg" width="275" height="413" alt=""></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">02</span><h3>D&eacute;cor</h3>
+        <p>Candles, candle sticks, room scents, picture frames, throw pillows, clocks, rugs, art, lamps, silk florals and greens, and more.</p>
+        <img class="thumb" src="assets/decor-bird-jars.jpg" width="275" height="413" alt=""></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">03</span><h3>Lighting</h3>
+        <p>Table, floor, ceiling, wall and outdoor lighting, from traditional, ornate chandeliers to rope and metal lamps.</p>
+        <img class="thumb" src="assets/lighting-bottle-chandelier.jpg" width="275" height="413" alt=""></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">04</span><h3>Bedding</h3>
+        <p>Helping you find your dream combination of color, texture and comfort, including Bella Notte linens, Pine Cone Hill and Pom Pom at Home.</p></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">05</span><h3>Bath &amp; Fragrance</h3>
+        <p>Bath and body lines such as Lollia, Barr-Co and Pr&eacute; de Provence, and scented candles including Niven Morgan, Nest, Lafco and Voluspa.</p></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">06</span><h3>Pantry</h3>
+        <p>A celebration of food and cooking: gourmet foods and beautiful kitchenwares, from Tea Fort&eacute; tea to Epicurean cutting boards and kitchen linens.</p></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">07</span><h3>Paper</h3>
+        <p>Old Bryan Paper: personalized invitations and announcements for any occasion or life event, plus greeting cards.</p></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">08</span><h3>Baby</h3>
+        <p>Bibs, custom bedding, nursery decor, diaper bags and baby clothing, plus gifts for a baby shower.</p></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">09</span><h3>Wardrobe</h3>
+        <p>Eclectic yet refined clothing, jewelry, shoes, scarves and handbags.</p></div></article>
+      <article class="dept"><div class="dept-row"><span class="no">10</span><h3>Christmas</h3>
+        <p>Christmas trees throughout the store, with ornaments, holiday home decor, gifts and trims.</p>
+        <img class="thumb" src="assets/christmas-tree-monogram.jpg" width="275" height="414" alt=""></div></article>
+    </div>
+
+    <div class="carry-foot">
+      <p class="fineprint">Departments and brands are listed as described on oldbryan.com. Selection changes often, so please call the store to ask about a particular line.</p>
+      <div class="plates">
+        <figure class="plate"><div class="ph"><img src="assets/decor-bird-jars.jpg" width="275" height="413" alt="White ceramic lidded jars topped with sculpted birds, stacked on books"></div><figcaption>D&eacute;cor</figcaption></figure>
+        <figure class="plate"><div class="ph"><img src="assets/christmas-tree-monogram.jpg" width="275" height="414" alt="A Christmas tree decorated with a large letter E monogram, red berries and framed ornaments"></div><figcaption>Christmas in the store</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DESIGN ================= -->
+<section class="design" id="design" aria-labelledby="design-title">
+  <div class="wrap design-grid">
+    <div class="design-panel dark">
+      <p class="kicker">Old Bryan Design</p>
+      <h2 id="design-title">Design services, headed by <em>Grant Conlee</em></h2>
+      <p>Old Bryan Design is a division of Old Bryan Marketplace that offers full design services. Our philosophy is that your home should be a reflection of you.</p>
+      <ul class="svc">
+        <li>Space Planning</li>
+        <li>Flooring Design &amp; Selection</li>
+        <li>Lighting Design &amp; Selection</li>
+        <li>Furniture Selection</li>
+        <li>Accessories and Art Installation</li>
+        <li>Bedding Installation</li>
+        <li>Residential and Commercial Design consultations</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-paper" href="tel:+19797793245">Call for an appointment</a>
+      </div>
+    </div>
+    <div class="design-photo">
+      <figure class="plate">
+        <div class="ph"><img src="assets/design-christmas-tree.jpg" width="275" height="367" alt="A decorated Christmas tree beside a staircase inside the store"></div>
+        <figcaption>A tree in the store at Christmas</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VISIT ================= -->
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="kicker">Plan your visit</p>
+      <h2 id="visit-title">Come browse, sit, or <em>stay a while</em></h2>
+      <p class="addr">202 South Bryan Avenue<br>Bryan, Texas 77803</p>
+      <p class="addr-sub">Historic Downtown Bryan</p>
+      <a class="phone-big" href="tel:+19797793245">979&#8209;779&#8209;3245</a>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=202+S+Bryan+Ave%2C+Bryan%2C+TX+77803" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-secondary" href="tel:+19797793245">Call the store</a>
+      </div>
+
+      <table class="hours">
+        <caption>Store hours</caption>
+        <tbody>
+          <tr><th scope="row">Monday</th><td>10am &ndash; 5pm</td></tr>
+          <tr><th scope="row">Tuesday</th><td>10am &ndash; 5pm</td></tr>
+          <tr><th scope="row">Wednesday</th><td>10am &ndash; 5pm</td></tr>
+          <tr><th scope="row">Thursday</th><td>10am &ndash; 5pm</td></tr>
+          <tr><th scope="row">Friday</th><td>10am &ndash; 5pm</td></tr>
+          <tr><th scope="row">Saturday</th><td>10am &ndash; 5pm</td></tr>
+          <tr class="closed"><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+      <p class="hours-note">Monday&ndash;Saturday hours as listed on oldbryan.com. Sunday closed as listed by Destination Bryan, MapQuest and Wanderlog. Some listings show a 6pm closing, so please call to confirm.</p>
+      <p class="holiday"><b>PLACEHOLDER</b> &middot; Holiday hours: to be confirmed with the store.</p>
+
+      <ul class="visit-links">
+        <li><a href="https://www.facebook.com/oldbryan" target="_blank" rel="noopener">Follow us on Facebook</a></li>
+        <li><a href="https://www.downtown202.com/" target="_blank" rel="noopener">Downtown 202 event venue</a></li>
+      </ul>
+    </div>
+
+    <figure class="map">
+      <div class="frame">
+        <iframe class="mapframe" title="Map of Old Bryan Marketplace at 202 South Bryan Avenue, Bryan, TX" src="https://www.google.com/maps?q=202+S+Bryan+Ave,+Bryan,+TX+77803&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <figcaption><span>202 South Bryan Avenue, Bryan, Texas 77803</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=202+S+Bryan+Ave%2C+Bryan%2C+TX+77803" target="_blank" rel="noopener">Open in Google Maps &rarr;</a></figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer class="footer dark">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="footer-logo" href="#top" aria-label="Old Bryan Marketplace, home"><img src="assets/logo-old-bryan-marketplace.png" width="341" height="47" alt="Old Bryan Marketplace"></a>
+        <p class="wordmark">Old Bryan <span>Marketplace</span></p>
+        <p>Treasures old and new in Historic Downtown Bryan.</p>
+      </div>
+      <div>
+        <p class="lbl">Visit</p>
+        <p>202 South Bryan Avenue<br>Bryan, Texas 77803</p>
+        <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=202+S+Bryan+Ave%2C+Bryan%2C+TX+77803" target="_blank" rel="noopener">Get directions</a></p>
+      </div>
+      <div>
+        <p class="lbl">Call</p>
+        <p><a href="tel:+19797793245">979&#8209;779&#8209;3245</a></p>
+        <p><a href="https://www.facebook.com/oldbryan" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+      <div>
+        <p class="lbl">Hours</p>
+        <p>Mon&ndash;Sat 10am&ndash;5pm<br>Sunday closed</p>
+      </div>
+    </div>
+    <div class="legal">
+      <p>&copy; Old Bryan Marketplace</p>
+      <p>Mockup — content pending owner review</p>
+    </div>
+  </div>
+</footer>
+
+<div class="bar dark" role="region" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+19797793245">Call</a>
+  <a class="btn btn-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=202+S+Bryan+Ave%2C+Bryan%2C+TX+77803" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeGoodsStore",
+  "name": "Old Bryan Marketplace",
+  "url": "https://oldbryan.com/",
+  "telephone": "+1-979-779-3245",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "202 South Bryan Avenue",
+    "addressLocality": "Bryan",
+    "addressRegion": "TX",
+    "postalCode": "77803",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "10:00",
+      "closes": "17:00"
+    }
+  ],
+  "sameAs": ["https://www.facebook.com/oldbryan"]
+}
+<\/script>
+</body>
+</html>
